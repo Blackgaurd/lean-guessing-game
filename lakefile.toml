@@ -1,0 +1,10 @@
+name = "lean-guessing-game"
+version = "0.1.0"
+defaultTargets = ["lean-guessing-game"]
+
+[[lean_lib]]
+name = "LeanGuessingGame"
+
+[[lean_exe]]
+name = "lean-guessing-game"
+root = "Main"
